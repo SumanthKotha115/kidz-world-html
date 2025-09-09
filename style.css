@@ -176,11 +176,12 @@ footer img {
 
 
 footer img {
-  width: 80px;        /* adjust size as needed */
-  height: 80px;       /* keep width and height equal */
-  border-radius: 50%; /* makes it perfectly round */
-  object-fit: cover;  /* ensures image covers the circle nicely */
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
 }
+
 
 
 /* =======================
